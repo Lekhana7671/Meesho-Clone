@@ -17,63 +17,69 @@
 <body
     style="background-color: #ffffff; font-family: Arial, sans-serif; color: #333; overflow-x: hidden; width: 100%; margin: 0;">
 
-    <nav class="navbar bg-white sticky-top" style="border-bottom: 1px solid #eeeeee; padding: 10px 12px;">
+    <nav class="navbar bg-white sticky-top p-0" style="height: 75px; border-bottom: 1px solid #eeeeee; z-index: 1000;">
 
-        <div class="container-fluid d-flex align-items-center justify-content-between flex-nowrap" style="gap: 10px;">
+        <div class="container-fluid d-flex align-items-center justify-content-between flex-nowrap px-3 px-lg-5"
+            style="gap: 8px;">
 
-            <a href="" style="flex-shrink: 0;">
-                <img src="https://www.meesho.com/assets/svgicons/meeshoLogo.svg" alt="Meesho" class="img-fluid"
-                    style="width: clamp(75px, 11vw, 160px); height: auto;">
+            <a href="#" class="navbar-brand m-0 flex-shrink-0" style="width: 160px;">
+
+                <img src="https://www.meesho.com/assets/svgicons/meeshoLogo.svg" alt="Meesho"
+                    style="width: 160px; height: auto; display: block;">
+
             </a>
 
-            <div class="flex-grow-1" style="min-width: 0; max-width: 750px;">
 
-                <div class="input-group flex-nowrap">
+            <div class="input-group flex-nowrap flex-shrink-1 ms-1"
+                style="height: 48px; width: 700px; max-width: 800px; min-width: 150px;">
 
-                    <span class="input-group-text bg-white"
-                        style="border: 1px solid #9999b3; border-right: none; padding: 8px;">
+                <span class="input-group-text bg-white"
+                    style="border: 1px solid #9999a8; border-right: none; padding: 0 12px;">
 
-                        <i class="fa-solid fa-magnifying-glass"
-                            style="color: #85859b; font-size: clamp(13px, 1.5vw, 22px);">
-                        </i>
+                    <i class="fa-solid fa-magnifying-glass" style="font-size: 20px; color: #85859b;"></i>
 
-                    </span>
+                </span>
 
-                    <input type="text" class="form-control shadow-none"
-                        placeholder="Try Saree, Kurti or Search by Product Code"
-                        style="border: 1px solid #9999b3; border-left: none; min-width: 0; font-size: clamp(9px, 1.1vw, 16px);">
-
-                </div>
+                <input type="text" class="form-control shadow-none"
+                    placeholder="Try Saree, Kurti or Search by Product Code"
+                    style="border: 1px solid #9999a8; border-left: none; min-width: 0; font-size: 15px; padding-left: 3px;">
 
             </div>
 
-            <div class="d-flex align-items-center flex-shrink-0" style="gap: clamp(8px, 2vw, 30px);">
 
-                <a href="#" class="text-decoration-none text-dark d-none d-xl-block"
-                    style="font-size: 15px; border-right: 2px solid #dddddd; padding-right: 15px; white-space: nowrap;">
+            <div class="d-flex align-items-center flex-shrink-0" style="gap: 0; margin-left: 12px;">
+
+
+                <a href="#" class="text-decoration-none text-dark d-none d-xl-flex align-items-center"
+                    style="height: 42px; padding: 0 15px; font-size: 16px; border-right: 2px solid #dddddd; white-space: nowrap;">
+
                     Become a Supplier
+
                 </a>
 
-                <a href="#" class="text-decoration-none text-dark d-none d-xl-block"
-                    style="font-size: 15px; border-right: 2px solid #dddddd; padding-right: 15px; white-space: nowrap;">
+
+                <a href="#" class="text-decoration-none text-dark d-none d-xl-flex align-items-center"
+                    style="height: 42px; padding: 0 15px; font-size: 16px; border-right: 2px solid #dddddd; white-space: nowrap;">
+
                     Investor Relations
+
                 </a>
 
-                <a href="#" class="text-decoration-none text-dark d-flex flex-column align-items-center"
-                    style="font-size: clamp(9px, 1vw, 15px); white-space: nowrap;">
+                <a href="#"
+                    class="text-decoration-none text-dark d-flex flex-column align-items-center justify-content-center"
+                    style="width: 70px; font-size: 15px; white-space: nowrap;">
 
-                    <i class="fa-regular fa-user" style="font-size: clamp(16px, 2vw, 25px);">
-                    </i>
+                    <i class="fa-regular fa-user" style="font-size: 21px;"></i>
 
                     <span>Profile</span>
 
                 </a>
 
-                <a href="#" class="text-decoration-none text-dark d-flex flex-column align-items-center"
-                    style="font-size: clamp(9px, 1vw, 15px); white-space: nowrap;">
+                <a href="#"
+                    class="text-decoration-none text-dark d-flex flex-column align-items-center justify-content-center"
+                    style="width: 70px; font-size: 15px; white-space: nowrap;">
 
-                    <i class="fa-solid fa-cart-shopping" style="font-size: clamp(16px, 2vw, 25px);">
-                    </i>
+                    <i class="fa-solid fa-cart-shopping" style="font-size: 21px;"></i>
 
                     <span>Cart</span>
 
@@ -346,7 +352,7 @@
                 </button>
             </div>
 
-          
+
             <div class="position-absolute top-50 translate-middle-y d-grid" style="right: 6%;
             width: 31%;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -356,48 +362,48 @@
             row-gap: clamp(5px, 1.5vw, 22px);
             z-index: 1;">
 
-                
+
                 <div class="d-flex justify-content-center align-items-center w-100">
                     <a href=""><img src="https://images.meesho.com/images/marketing/1744722796811.webp" alt="Lehengas"
-                        class="img-fluid" style="width: 90%;
+                            class="img-fluid" style="width: 90%;
                     max-width: 175px;
                     height: auto;
                     object-fit: contain;
                     transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'"
-                        onmouseout="this.style.transform='translateY(0)'"></a>
+                            onmouseout="this.style.transform='translateY(0)'"></a>
                 </div>
 
-                
+
                 <div class="d-flex justify-content-center align-items-center w-100">
                     <a href=""><img src="https://images.meesho.com/images/marketing/1744635113661.webp" alt="Menwear"
-                        class="img-fluid" style="width: 90%;
+                            class="img-fluid" style="width: 90%;
                     max-width: 175px;
                     height: auto;
                     object-fit: contain;
                     transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'"
-                        onmouseout="this.style.transform='translateY(0)'"></a>
+                            onmouseout="this.style.transform='translateY(0)'"></a>
                 </div>
 
-            
+
                 <div class="d-flex justify-content-center align-items-center w-100">
                     <a href=""><img src="https://images.meesho.com/images/marketing/1744635139351.webp" alt="Sarees"
-                        class="img-fluid" style="width: 90%;
+                            class="img-fluid" style="width: 90%;
                     max-width: 175px;
                     height: auto;
                     object-fit: contain;
                     transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'"
-                        onmouseout="this.style.transform='translateY(0)'"></a>
+                            onmouseout="this.style.transform='translateY(0)'"></a>
                 </div>
 
-             
+
                 <div class="d-flex justify-content-center align-items-center w-100">
                     <a href=""><img src="https://images.meesho.com/images/marketing/1744635189897.webp" alt="Jewellery"
-                        class="img-fluid" style="width: 90%;
+                            class="img-fluid" style="width: 90%;
                     max-width: 175px;
                     height: auto;
                     object-fit: contain;
                     transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'"
-                        onmouseout="this.style.transform='translateY(0)'"></a>
+                            onmouseout="this.style.transform='translateY(0)'"></a>
                 </div>
 
             </div>
